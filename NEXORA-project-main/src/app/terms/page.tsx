@@ -1,0 +1,2 @@
+import InfoPage from "@/components/layout/InfoPage"; export const metadata={title:"Terms of Service"};
+export default function Page(){return <InfoPage title="Terms of service" eyebrow="TERMS"><p>This storefront is a non-production demonstration. Its sample catalogue and prices may not represent actual inventory or offers.</p><p>Before launch, replace this page with your business terms covering orders, pricing, payment, cancellations, liability and applicable law.</p><p>This template is not legal advice.</p></InfoPage>}
